@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Virtual environment
+.venv/
+
+# Vector database
+chroma_db/
+
+# Store API keys
+stores.json
+
+# Python cache
+__pycache__/
+*.pyc
